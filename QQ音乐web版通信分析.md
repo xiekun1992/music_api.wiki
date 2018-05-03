@@ -2,4 +2,4 @@
 2. [单曲](https://github.com/xiekun1992/music_api/wiki/QQ%E9%9F%B3%E4%B9%90%E5%8D%95%E6%9B%B2)
 3. [专辑](https://github.com/xiekun1992/music_api/wiki/QQ%E9%9F%B3%E4%B9%90%E4%B8%93%E8%BE%91)
 4. [歌词](https://github.com/xiekun1992/music_api/wiki/QQ%E9%9F%B3%E4%B9%90%E6%AD%8C%E8%AF%8D)
-5. 播放地址(获取参数、拼接地址)
+5. 播放地址([获取参数](https://github.com/xiekun1992/music_api/wiki/QQ%E9%9F%B3%E4%B9%90%E6%92%AD%E6%94%BE%E5%9C%B0%E5%9D%80-%E8%8E%B7%E5%8F%96%E5%8F%82%E6%95%B0)、拼接地址)
